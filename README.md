@@ -51,6 +51,9 @@ Full training and gaming don't share one GPU well. Throttled or small jobs can s
 
 ## How people can contribute
 
+After cloning, run `sh ci/install-hooks.sh` once, so the identity check runs
+before every commit.
+
 Checked 15 Nov 2026 for what is actually open, ordered roughly by how open the door is (judgment from each project's published requirements):
 
 1. **Petals server — open today.** Self-serve: any GPU with 4+ GB VRAM hosts blocks of a shared model, serving inference and adapter-based fine-tuning, not full training. The public swarm is live, and its health monitor shows some models short on servers.
