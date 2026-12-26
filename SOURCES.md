@@ -12,11 +12,11 @@ was fetched once on 21 December 2026.
 
 ## Sources
 
-- 15 November 2026: <https://www.primeintellect.ai/blog/intellect-2> - INTELLECT-2: The First Globally Distributed Reinforcement Learning Training of a 32B Parameter Model. Used in `README.md`, `old-details.md`.
-- 15 November 2026: <https://tech.yahoo.com/ai/articles/span-wants-turn-homes-mini-120000696.html> - Span wants to turn homes into mini data centers. Used in `README.md`, `old-details.md`.
-- 15 November 2026: <https://nousresearch.com/nous-psyche> - Democratizing AI: The Psyche Network Architecture | Nous Research. Used in `README.md`, `old-details.md`, `docs/psyche-topology.md`.
-- 15 November 2026: <https://deepmind.google/blog/decoupled-diloco> - Decoupled DiLoCo: Resilient, Distributed AI Training at Scale — Google DeepMind. Used in `README.md`, `old-details.md`.
-- 15 November 2026: <https://arxiv.org/abs/2605.29359v1> - [2605.29359v1] Does Distributed Training Undermine Compute Governance?. Used in `README.md`, `old-details.md`.
+- 15 November 2026: <https://www.primeintellect.ai/blog/intellect-2> - INTELLECT-2: The First Globally Distributed Reinforcement Learning Training of a 32B Parameter Model. Used in `README.md`.
+- 15 November 2026: <https://tech.yahoo.com/ai/articles/span-wants-turn-homes-mini-120000696.html> - Span wants to turn homes into mini data centers. Used in `README.md`.
+- 15 November 2026: <https://nousresearch.com/nous-psyche> - Democratizing AI: The Psyche Network Architecture | Nous Research. Used in `README.md`, `docs/psyche-topology.md`.
+- 15 November 2026: <https://deepmind.google/blog/decoupled-diloco> - Decoupled DiLoCo: Resilient, Distributed AI Training at Scale — Google DeepMind. Used in `README.md`.
+- 15 November 2026: <https://arxiv.org/abs/2605.29359v1> - [2605.29359v1] Does Distributed Training Undermine Compute Governance?. Used in `README.md`.
 
 ## Own pages and artifacts
 
