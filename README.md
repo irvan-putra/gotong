@@ -139,4 +139,6 @@ private initially.
 
 ---
 
+The work on this repository is tracked in its [issues](https://github.com/irvan-putra/gotong/issues).
+
 Built with AI assistance (Instinct and others). Not everything has been reviewed by Irvan.
